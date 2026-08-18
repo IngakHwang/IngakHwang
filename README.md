@@ -40,7 +40,7 @@
 
 `2026~` [wiki-rag](https://github.com/IngakHwang/wiki-rag) — 개인 지식베이스 의미 검색기. 임베딩 모델 5종을 제 노트 12문제로 실측 비교해 선택
 
-`2026~` [Obsi-mcp](https://github.com/IngakHwang/Obsi-mcp) — 지식베이스를 스마트폰에서 읽기 위한 MCP 서버 (Cloudflare Workers, 실사용 중)
+`2026~` Obsi-mcp — 지식베이스를 스마트폰에서 읽기 위한 MCP 서버 (Cloudflare Workers, 실사용 중 · 비공개 저장소)
 
 `2026~` 얼룩 판독 도구 — 세탁 후에도 남은 얼룩을 사진으로 판독. 학습 데이터가 없어 현장 지식을 규칙 로직으로 먼저 구현 (진행 중)
 
