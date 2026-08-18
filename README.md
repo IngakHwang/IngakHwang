@@ -57,13 +57,13 @@
 **Tool**
 
 ```
-Git` `Github` `Claude Code` `Notion` `Obsidian` `Eclipse` `Intellij` `Android Studio` `VS Code`
+Git` `Github` `Bitbucket` `Jira` `Confluence` `Claude Code` `Notion` `Obsidian` `Eclipse` `Intellij` `Android Studio` `Visual Studio` `VS Code`
 ```
 
 **Skill — 직접 손으로 짠 것**
 
 ```
-java` `Kotlin` `spring` `Android` `Mysql` `Oracle` `HTML5` `CSS3` `Javascript` `Bootstrap` `Ajax` `Jquery` `NaverCloud`
+java` `Kotlin` `C#` `spring` `Android` `Mysql` `Oracle` `HTML5` `CSS3` `Javascript` `Bootstrap` `Ajax` `Jquery` `NaverCloud`
 ```
 
 **Skill — AI(Claude Code)와 함께 만든 것 (2026)**
