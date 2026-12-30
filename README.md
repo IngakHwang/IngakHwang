@@ -36,13 +36,7 @@
 
 ## 🧾Project
 
-`2026~` [laundry-claim](https://github.com/IngakHwang/laundry-claim) — 세탁공장 클레임 티켓 시스템. 접수→지시→담당→처리를 한곳에서. 로컬 LLM 상담(문서 근거만 답함)·사진 품목 판독·카카오톡 알림 · 🔗 [데모 배포 중](https://laundry-claim.onrender.com) (무료 서버라 첫 접속 1분)
-
 `2026~` [wiki-rag](https://github.com/IngakHwang/wiki-rag) — 개인 지식베이스 의미 검색기. 임베딩 모델 5종을 제 노트 12문제로 실측 비교해 선택
-
-`2026~` Obsi-mcp — 지식베이스를 스마트폰에서 읽기 위한 MCP 서버 (Cloudflare Workers, 실사용 중 · 비공개 저장소)
-
-`2026~` 얼룩 판독 도구 — 세탁 후에도 남은 얼룩을 사진으로 판독. 학습 데이터가 없어 현장 지식을 규칙 로직으로 먼저 구현 (진행 중)
 
 `2021.09~2021.12` java, spring기반 웹프로젝트 : [KEPL (Team)](https://github.com/IngakHwang/KEPL) — 팀장
 
